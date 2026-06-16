@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">হারাম ব্লকার</string>
+    <string name="status">অবস্থা</string>
+    <string name="categories">বিভাগসমূহ</string>
+    <string name="custom_list">কাস্টম তালিকা</string>
+    <string name="settings">সেটিংস</string>
+    <string name="auto_start">স্বয়ংক্রিয় শুরু</string>
+    <string name="pin_protection">PIN সুরক্ষা</string>
+    <string name="add_domain">ডোমেইন যোগ করুন</string>
+</resources>

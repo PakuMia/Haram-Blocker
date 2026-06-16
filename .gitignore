@@ -1,0 +1,27 @@
+# Gradle files
+.gradle/
+build/
+*.apk
+*.ap_
+*.aab
+
+# Local configuration file
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.swp
+*.swo
+.DS_Store
+out/
+
+# Build output
+bin/
+gen/
+
+# Proguard files
+proguard-mapping.txt
+
+# Misc
+*.log
